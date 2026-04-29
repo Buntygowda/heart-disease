@@ -6,7 +6,17 @@ from reportlab.pdfgen import canvas
 # Load trained model and scaler
 model = joblib.load("heart_disease_hybrid_model.pkl")
 scaler = joblib.load("scaler.pkl")
+#for testing git
+#line 2
+#line 3
 
+
+
+
+
+
+
+#end
 # Streamlit UI
 st.set_page_config(page_title="Heart Disease Prediction", layout="wide")
 st.title("💓 Heart Disease Prediction App")
